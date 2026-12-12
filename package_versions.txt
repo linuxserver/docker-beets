@@ -78,7 +78,7 @@ crossbeam-epoch            0.9.18            rust-crate
 crossbeam-queue            0.3.12            rust-crate                   
 crossbeam-utils            0.8.21            rust-crate                   
 curl                       8.23.0-r0         apk                          
-dbus-libs                  1.16.2-r1         apk                          
+dbus-libs                  1.16.6-r0         apk                          
 dolby_vision               3.3.2             rust-crate                   
 duktape-libs               2.7.0-r2          apk                          
 either                     1.15.0            rust-crate                   
@@ -135,7 +135,7 @@ httpcore2                  2.18.1            python
 httpx                      0.29.0            python                       
 httpx2                     2.18.1            python                       
 hwdata-pci                 0.401-r0          apk                          
-idna                       3.21              python                       
+idna                       3.22              python                       
 imagemagick                7.1.2.36-r0       apk                          
 imagemagick-jp2            7.1.2.36-r0       apk                          
 imagemagick-jpeg           7.1.2.36-r0       apk                          
@@ -186,7 +186,7 @@ libdv                      1.0.0-r8          apk
 libeconf                   0.8.3-r0          apk                          
 libelf                     0.194-r0          apk                          
 libexpat                   2.11.0-r0         apk                          
-libffi                     3.8.2-r0          apk                          
+libffi                     3.8.3-r0          apk                          
 libflac                    1.4.3-r2          apk                          
 libgcc                     15.2.0-r2         apk                          
 libgomp                    15.2.0-r2         apk                          
@@ -310,10 +310,10 @@ paste                      1.0.15            rust-crate
 pastey                     0.1.0             rust-crate                   
 pcre2                      10.49-r0          apk                          
 pillow                     13.0.0            python                       
-pip                        26.3              python                       
+pip                        26.3.1            python                       
 pixman                     0.46.4-r0         apk                          
 pkgconf                    2.5.1-r0          apk                          
-platformdirs               4.14.9            python                       
+platformdirs               4.14.10           python                       
 platformdirs               4.4.0             python                       
 ppv-lite86                 0.2.21            rust-crate                   
 proc-macro2                1.0.95            rust-crate                   
