@@ -131,9 +131,9 @@ gui-arm64                  UNKNOWN           binary
 h11                        0.16.0            python                       
 harfbuzz                   12.2.0-r0         apk                          
 httpcore                   1.0.9             python                       
-httpcore2                  2.18.2            python                       
+httpcore2                  2.18.4            python                       
 httpx                      0.29.0            python                       
-httpx2                     2.18.2            python                       
+httpx2                     2.18.4            python                       
 hwdata-pci                 0.401-r0          apk                          
 idna                       3.22              python                       
 imagemagick                7.1.2.36-r0       apk                          
@@ -294,7 +294,7 @@ num-integer                0.1.46            rust-crate
 num-rational               0.4.2             rust-crate                   
 num-traits                 0.2.19            rust-crate                   
 numactl                    2.0.18-r0         apk                          
-numpy                      2.5.5             python                       
+numpy                      2.6.0             python                       
 oauthlib                   4.0.1             python                       
 once_cell                  1.21.3            rust-crate                   
 oniguruma                  6.9.10-r0         apk                          
